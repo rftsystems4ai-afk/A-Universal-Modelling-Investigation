@@ -1,0 +1,2 @@
+# Evidence integrity checkpoint
+All six original source/output SHA256 values match research/journal/UMI-003-005.md. Remote Git blob readback matches local source bytes: UMI-003 ac5af1624dcaf09472f0a19c5d310b1a20477624; UMI-004 644afa3024cf03da16a8c98c477c70d30e64949d; UMI-005 71921fac2c08f78a7b7bf799cb9f0e89302003e9. Local backup UMI-003-005-original-evidence.zip SHA256 aa51e5e3de31d35ca6652aa7c2a883a427d049535b99df38a9de96fb6c65a1bf. Raw JSON remote upload remains pending; checksum verification is not independent numerical verification. UMI-006 remains gated.
