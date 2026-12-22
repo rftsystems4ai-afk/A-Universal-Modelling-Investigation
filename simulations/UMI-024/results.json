@@ -1,0 +1,17 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "n": 32,
+  "tolerance": 1e-10,
+  "initial_energy": 0.9999999999999994,
+  "final_diffusion_energy": 0.00026897857688111787,
+  "max_energy_increase": -4.6323332644841167e-07,
+  "wave_energy_error": 2.220446049250313e-16,
+  "mean_error": 8.730537993939524e-17,
+  "checks": {
+    "monotone": true,
+    "conservative": true,
+    "mean": true,
+    "distinct": true
+  }
+}
