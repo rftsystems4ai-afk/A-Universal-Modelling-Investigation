@@ -39,4 +39,3 @@ Both supplementary ZIPs passed archive integrity tests in this checkpoint. These
 - UMI-Volume-II-Supplement.zip: e054cce6c781e2edab37daf003ce42fd19f56b241c5181a775920e6ad7b7ef63
 
 Status: mathematical index and publication metadata checkpoint; not a complete remote source/raw evidence mirror. Historical archival exceptions remain until byte-level remote reconciliation. No independent verification or empirical discovery claimed. Next: Volume III, Geometry, Fields and Interactions, UMI-021 relational geometry. Prior roadmap retained as history.
-Notion: https://app.notion.com/p/43e264641b6381728492ded9c366d223
