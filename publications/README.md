@@ -18,4 +18,8 @@ The six locally retained publication supplements were opened successfully. Every
 
 This is a local archive integrity check, not a new execution of all experiments, an independent external verification, or a comparison with the live Zenodo downloads. Volume VI includes a separately reconstructed UMI-051 implementation. Earlier checkpoints remain historical records rather than the current publication register.
 
-The complete binary supplements have not yet been mirrored into this repository. Obtain the publication supplements through their DOI records.
+
+## Complete evidence collection — v1.0.0
+
+[Download the evidence collection from GitHub Releases](https://github.com/rftsystems4ai-afk/A-Universal-Modelling-Investigation/releases/tag/v1.0.0). The author reports publishing the release with the supplementary ZIP attached. The release asset has not yet been independently downloaded and checked against the local archive. Zenodo remains the publication reference for each volume.
+
