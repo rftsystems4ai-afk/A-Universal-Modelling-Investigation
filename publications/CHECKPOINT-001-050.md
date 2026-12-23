@@ -72,4 +72,3 @@ Volume V DOI supplied by author. Prior conversation reports ten successful repla
 ## Volume VI roadmap
 051 cosmological foundations; 052 expansion/redshift; 053 distance/geometry; 054 gravity; 055 matter/rotation; 056 structure formation; 057 competing models; 058 independent predictions; 059 validation/falsification; 060 synthesis. Separate analytical results, synthetic controls and empirical tests. No physical theory privileged.
 
-Notion journal: https://app.notion.com/p/43e264641b6381728492ded9c366d223
