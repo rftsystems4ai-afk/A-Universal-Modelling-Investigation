@@ -15,4 +15,3 @@ Every volume must distinguish established mathematics, proved consequences, cond
 
 Current blocker: UMI-003–005 raw outputs and remote source checksum readback remain pending. UMI-006 not started. No DOI assigned in this record. Zenodo publication remains under author control.
 
-Notion journal: https://app.notion.com/p/43e264641b6381728492ded9c366d223
