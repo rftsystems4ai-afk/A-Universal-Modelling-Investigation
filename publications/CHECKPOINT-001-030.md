@@ -57,4 +57,3 @@ Volume III archive: 83 entries, ZIP integrity checked in this checkpoint. Prior 
 
 Status: 30 investigations, three published volumes as reported by author. This checkpoint supersedes 001–020 for current status while preserving history. Full remote source/raw evidence mirror remains outstanding. Next: Volume IV — Emergence, Thermodynamics and Time, UMI-031. No universal sufficiency or physical gravity derivation claimed.
 
-Notion: https://app.notion.com/p/43e264641b6381728492ded9c366d223
