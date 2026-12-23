@@ -21,5 +21,5 @@ This is a local archive integrity check, not a new execution of all experiments,
 
 ## Complete evidence collection — v1.0.0
 
-[Download the evidence collection from GitHub Releases](https://github.com/rftsystems4ai-afk/A-Universal-Modelling-Investigation/releases/tag/v1.0.0). The author reports publishing the release with the supplementary ZIP attached. The release asset has not yet been independently downloaded and checked against the local archive. Zenodo remains the publication reference for each volume.
+[Download the evidence collection from GitHub Releases](https://github.com/rftsystems4ai-afk/A-Universal-Modelling-Investigation/releases/tag/v1.0.0). The author reports publishing the release with the supplementary ZIP attached. A user-supplied copy was checked against the original local mirror: identical SHA-256 `3474bc235e973ae10d66129ac2887ee8b24160dc1a1c955a4b185172165abb7a`, 1,114,647 bytes, and all 568 consolidated manifest entries matched. Direct retrieval from the public release has not been independently verified. Zenodo remains the publication reference for each volume.
 
