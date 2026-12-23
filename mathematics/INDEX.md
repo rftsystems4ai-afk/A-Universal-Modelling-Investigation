@@ -83,16 +83,16 @@ This index summarises the sixty investigations. It is a navigation aid, not a su
 
 | Investigation | Mathematical result or scope |
 |---|---|
-| 51 | Expansion history from distance derivatives under flat FLRW assumptions; differentiation amplifies noise |
-| 52 | Identical present expansion rate does not identify expansion history |
-| 53 | Distance–curvature degeneracy under FLRW geometry |
-| 54 | Circular speed alone does not identify mass and gravity separately |
-| 55 | SPARC rotation-curve comparison; within-galaxy held-out radii, not unseen galaxies |
-| 56 | Linear growth reconstruction under a specified background and perturbation equation |
-| 57 | Matter–gravity compensation preserves the specified linear growth equation |
-| 58 | Conditional redshift-drift predictions discriminate selected distance-degenerate models |
-| 59 | Gaussian discrimination depends on separation and covariance |
-| 60 | Identifiability and predictive factorisation; observational agreement does not imply physical uniqueness |
+| 051 | Expansion history from distance derivatives under flat FLRW assumptions; differentiation amplifies noise |
+| 052 | Identical present expansion rate does not identify expansion history |
+| 053 | Distance–curvature degeneracy under FLRW geometry |
+| 054 | Circular speed alone does not identify mass and gravity separately |
+| 055 | SPARC rotation-curve comparison; within-galaxy held-out radii, not unseen galaxies |
+| 056 | Linear growth reconstruction under a specified background and perturbation equation |
+| 057 | Matter–gravity compensation preserves the specified linear growth equation |
+| 058 | Conditional redshift-drift predictions discriminate selected distance-degenerate models |
+| 059 | Gaussian discrimination depends on separation and covariance |
+| 060 | Identifiability and predictive factorisation; observational agreement does not imply physical uniqueness |
 
 ## Interpretation
 
