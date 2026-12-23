@@ -12,6 +12,11 @@ A six-volume mathematical investigation of the shared requirements, predictive s
 - [Mathematical investigation index](mathematics/INDEX.md) — all sixty investigations, UMI-001–060.
 - [Evidence and reproducibility guide](#evidence-and-reproducibility) — how to locate and assess supporting material.
 
+
+## Complete evidence collection — v1.0.0
+
+[Download the evidence collection from GitHub Releases](https://github.com/rftsystems4ai-afk/A-Universal-Modelling-Investigation/releases/tag/v1.0.0). The author reports publishing the release with the supplementary ZIP attached. The release asset has not yet been independently downloaded and checked against the local archive. Zenodo remains the publication reference for each volume.
+
 ## Publication register
 
 | Volume | Title | Investigations | Publication |
@@ -48,7 +53,7 @@ Equivalently, there exists a unique map $q:F(X)\\to Z$ such that $Q=q\\circ F$. 
 | [data/](data/) | Data documentation |
 | [tests/](tests/) | Test documentation |
 
-This repository is a companion index and selected working-source archive, not a complete mirror of all sixty executable evidence bundles. Consult the supplementary material associated with each Zenodo volume for its publication evidence.
+This repository contains selected working sources; the complete supplementary collection is distributed separately through GitHub Releases. Consult the supplementary material associated with each Zenodo volume for its publication evidence.
 
 ## Evidence and reproducibility
 
