@@ -1,43 +1,75 @@
-# A Universal Modelling Investigation
+# A Universal Modelling Investigation (UMI)
 
-Founded 22 December 2026 — Liam Grinstead. RFT and ROD research programme.
+**Liam Grinstead · 2026**
 
-## Objective
-Reverse-engineer successful scientific frameworks to identify minimal common mathematical requirements, then reconstruct their predictions without assuming physical equivalence. Preserve negative results and distinguish proofs, conditional results, numerical checks, unverified hypotheses and independent verification.
+*Evidence before belief. Mathematics before interpretation. Integrity throughout.*
 
-## Workstreams
-UMI-001 spectral dynamics; 002 frequency and resonance; 003 light and electromagnetism; 004 quantum mechanics; 005 energy; 006 symmetry; 007 geometry and gravity; 008 thermodynamics; 009 time and history; 010 requirement elimination; 011 reconstruction; 012 cosmology.
+A six-volume mathematical investigation of the shared requirements, predictive structures and limitations of established physical models. The programme examines when mathematical descriptions are equivalent, when observations distinguish competing models, and when additional assumptions or measurements are necessary.
 
-## Evidence protocol
-Record assumptions, units, source references, code, parameters, tolerances, environment, raw output, SHA-256 and commit references. No empirical claim from simulation alone. Native ROD claims require reconciliation with its canonical manual.
+## Start here
 
-## First experiment
-UMI-002: compare oscillator, damped oscillator, discrete wave chain and finite quantum Hamiltonian; test spectral predictions, energy and norm, and isospectral transient counterexamples. Pending execution.
+- [Publication register](#publication-register) — six volumes, in reading order.
+- [Mathematical investigation index](mathematics/INDEX.md) — all sixty investigations, UMI-001–060.
+- [Evidence and reproducibility guide](#evidence-and-reproducibility) — how to locate and assess supporting material.
 
-Existing RFT and NexFrame repositories remain separate. No licence or public release decision has been made.
+## Publication register
 
-## Complete publication register — 23 December 2026
+| Volume | Title | Investigations | Publication |
+|---|---|---|---|
+| I | The Common Mathematical Requirements of Physical Reality | 001–010 | [Zenodo](https://doi.org/10.5281/zenodo.25544332) |
+| II | Quantum Dynamics, Light and Observation | 011–020 | [Zenodo](https://doi.org/10.5281/zenodo.25546593) |
+| III | Geometry, Fields and Interactions | 021–030 | [Zenodo](https://doi.org/10.5281/zenodo.25559273) |
+| IV | Emergence, Thermodynamics and Time | 031–040 | [Zenodo](https://doi.org/10.5281/zenodo.25561731) |
+| V | Universal Mathematical Reconstruction | 041–050 | [Zenodo](https://doi.org/10.5281/zenodo.25568288) |
+| VI | Cosmology, Predictions and Validation | 051–060 | [Zenodo](https://doi.org/10.5281/zenodo.25575647) |
 
-- Volume I — The Common Mathematical Requirements of Physical Reality: https://doi.org/10.5281/zenodo.25544332
-- Volume II — Quantum Dynamics, Light and Observation: https://doi.org/10.5281/zenodo.25546593
-- Volume III — Geometry, Fields and Interactions: https://doi.org/10.5281/zenodo.25559273
-- Volume IV — Emergence, Thermodynamics and Time: https://doi.org/10.5281/zenodo.25561731
-- Volume V — Universal Mathematical Reconstruction: https://doi.org/10.5281/zenodo.25568288
-- Volume VI — Cosmology, Predictions and Validation: https://doi.org/10.5281/zenodo.25575647
+Publication identifiers supplied by the author; live DOI resolution has not been independently confirmed.
 
-Sixty research stages reached; all six publications reported published by the author. Volume VI: nine original executable replays reported byte-identical; UMI-051 separately reconstructed. Independent external verification is not established.
+## Central mathematical result
 
-### Volume VI investigation register
+For an observation map $F:X\\to Y$ and a quantity of interest $Q:X\\to Z$, the quantity is identifiable from the observations precisely when
 
-- UMI-051 — Expansion and distance reconstruction
-- UMI-052 — Redshift and expansion degeneracy
-- UMI-053 — Distance and curvature degeneracy
-- UMI-054 — Orbital mass–gravity degeneracy
-- UMI-055 — SPARC rotation analysis (171 galaxies; within-galaxy held-out radii, not unseen galaxies)
-- UMI-056 — Linear gravitational growth
-- UMI-057 — Matter–gravity compensation
-- UMI-058 — Conditional redshift-drift predictions
-- UMI-059 — Gaussian statistical discrimination
-- UMI-060 — Predictive factorisation synthesis
+$$F(x)=F(y)\\implies Q(x)=Q(y).$$
 
-Central conclusion: observational agreement does not imply physical uniqueness.
+Equivalently, there exists a unique map $q:F(X)\\to Z$ such that $Q=q\\circ F$. This is a mathematical criterion for identifiability, not a claim that any particular physical theory is uniquely established.
+
+**Observational agreement does not imply physical uniqueness.**
+
+## Repository structure
+
+| Directory | Contents |
+|---|---|
+| [mathematics/](mathematics/) | Mathematical index and foundational derivations |
+| [research/](research/) | Research charter and selected investigation records |
+| [simulations/](simulations/) | Selected executable numerical experiments |
+| [evidence/](evidence/) | Selected integrity records and evidence receipts |
+| [publications/](publications/) | Historical publication checkpoints |
+| [references/](references/) | Reference notes |
+| [data/](data/) | Data documentation |
+| [tests/](tests/) | Test documentation |
+
+This repository is a companion index and selected working-source archive, not a complete mirror of all sixty executable evidence bundles. Consult the supplementary material associated with each Zenodo volume for its publication evidence.
+
+## Evidence and reproducibility
+
+1. Choose a volume and investigation from the mathematical index.
+2. Read the published derivation, including its assumptions and limitations.
+3. Obtain the corresponding supplementary evidence archive from the publication record.
+4. Verify supplied SHA-256 manifests before running code. Follow the archive-specific environment and execution instructions.
+5. Compare reproduced outputs with archived results and stated tolerances.
+
+The repository includes a [dependency file](requirements.txt) for selected experiments. Archive-specific dependencies take precedence.
+
+## Interpretation and limitations
+
+- **Analytical results:** mathematical statements under explicit assumptions.
+- **Numerical results:** computational tests of specified models and implementations.
+- **Empirical results:** comparisons with observational data, subject to dataset and validation limitations.
+- **Counterexamples and failures:** retained as evidence of model limitations.
+- **Independent verification:** not established merely by publication or author-side replay.
+
+UMI does not establish a uniquely correct universal physical theory. Its purpose is to identify mathematical requirements and distinguish what follows from assumptions from what observations actually establish.
+
+## Citation
+
+Cite Liam Grinstead (2026), the relevant volume title and its DOI from the publication register. Include the investigation identifier when discussing a specific result. Consult the individual publication records for applicable reuse terms; no repository-wide licence is asserted here.
